@@ -1,4 +1,4 @@
-# Chillcog Public Source License
+# Chillcog Public Source Licensec V1.0
 
 Copyright © Chillcog 2026
 
